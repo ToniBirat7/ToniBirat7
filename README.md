@@ -23,7 +23,6 @@ I'm not here just to use computers.
 I want to **understand them**, **design them**, **bit orchestrator**.
 
 You see code, it is not just logic it's a unseen frequency that tunes into reality.  
-Life? It’s not just about 0s and 1s, it’s about **balance**, **depth**, and **knowing your trueself**
 
 I love exploring things from scratch because **starting from nothing is the closest you can get to creation**.  
 
