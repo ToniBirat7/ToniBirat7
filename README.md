@@ -19,9 +19,6 @@ What am I doing?
 
 Sounds insane, right? That’s the point. Sanity doesn’t innovate.
 
-I'm not here just to use computers.
-I want to **understand them**, **design them**, **bit orchestrator**.
-
 You see code, it is not just logic it's a unseen frequency that tunes into reality.  
 
 I love exploring things from scratch because **starting from nothing is the closest you can get to creation**.  
