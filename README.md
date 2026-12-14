@@ -13,7 +13,7 @@ What am I doing?
 
 - Pursuing Bsc (Hons) Computer Science with AI [@BirminghamCityUniversity](https://www.bcu.ac.uk/)
 - Want to understand the working of a **computer from scratch** yes, I’m *literally* talking **flip-flops and transistors**
-- Current Interest **Agentic AI**, **Fine Tuning LLMs**, **DSA**
+- Current Interest **Agentic AI**, **LLMs**, **Looped Transformers**, **World Models**
 
 > *"Fix each transistor to create a bit."*
 
